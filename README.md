@@ -19,5 +19,5 @@ I enjoy building projects that turn AI concepts into practical applications, fro
  Connect With Me
 
 - LinkedIn: [Zainab Taleb](https://linkedin.com/in/zainab-taleb22/)
-- Portfolio: [[My Portfolio](https://engineer-zainabtaleb.github.io/)
+- Portfolio: [My Portfolio](https://engineer-zainabtaleb.github.io/)
 
